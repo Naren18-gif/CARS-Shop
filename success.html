@@ -1,0 +1,33 @@
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Booking Success</title>
+    <link rel="stylesheet" 
+    href="style.css">
+</head>
+<body>
+
+<h2>🎉 Your Car is Booked!</h2>
+
+<p id="details"></p>
+
+<script>
+let car = localStorage.getItem("selectedCar");
+let name = localStorage.getItem("customerName");
+
+// Generate discount code
+let code = "CAR" + Math.floor(Math.random() * 10000);
+
+document.getElementById("details").innerHTML = `
+Hello <b>${name}</b>,<br><br>
+You selected: <b>${car}</b> 🚗<br><br>
+Your discount code: <b>${code}</b> 🎟️<br><br>
+Show this code at the shop to get a discount.<br><br>
+Your car has been successfully booked!
+`;
+</script>
+
+</body>
+</html>
